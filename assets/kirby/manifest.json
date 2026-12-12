@@ -1,0 +1,555 @@
+{
+  "generated_at": "2026-12-06T13:41:51.810163+00:00",
+  "source_api": "https://wikirby.com/w/api.php",
+  "total_assets": 35,
+  "hd_count": 23,
+  "pixel_count": 12,
+  "states": {
+    "night_sleep": "./assets/kirby/hd/sleep.gif",
+    "bloated": "./assets/kirby/hd/rolling.gif",
+    "hungry": "./assets/kirby/hd/question.gif",
+    "thirsty": "./assets/kirby/hd/splat.gif",
+    "energy_burst": "./assets/kirby/hd/dance.gif",
+    "idle": "./assets/kirby/hd/idle.gif",
+    "petting": "./assets/kirby/hd/headpats.gif",
+    "inhale": "./assets/kirby/hd/inhale.gif",
+    "core_timer": "./assets/kirby/hd/lets_do_this.gif",
+    "celebrate": "./assets/kirby/hd/party.gif",
+    "cheer": "./assets/kirby/hd/cheer.gif",
+    "safety_lock": "./assets/kirby/hd/hmm.gif",
+    "morning_checkin": "./assets/kirby/hd/wake_up.gif",
+    "commute": "./assets/kirby/hd/on_my_way.gif"
+  },
+  "skins": {
+    "classic": {
+      "id": "classic",
+      "name_zh": "經典卡比",
+      "cost": 0,
+      "path": "./assets/kirby/hd/idle.gif",
+      "pixel_path": "./assets/kirby/pixel/idle.gif",
+      "pixelated": false
+    },
+    "parasol": {
+      "id": "parasol",
+      "name_zh": "陽傘卡比",
+      "cost": 150,
+      "path": "./assets/kirby/pixel/parasol.gif",
+      "pixelated": true
+    },
+    "cook": {
+      "id": "cook",
+      "name_zh": "廚師卡比",
+      "cost": 160,
+      "path": "./assets/kirby/pixel/cook.gif",
+      "pixelated": true
+    },
+    "sword": {
+      "id": "sword",
+      "name_zh": "劍士卡比",
+      "cost": 180,
+      "path": "./assets/kirby/pixel/sword.gif",
+      "pixelated": true
+    },
+    "painter": {
+      "id": "painter",
+      "name_zh": "畫家卡比",
+      "cost": 200,
+      "path": "./assets/kirby/pixel/painter.png",
+      "pixelated": true
+    },
+    "ninja": {
+      "id": "ninja",
+      "name_zh": "忍者卡比",
+      "cost": 220,
+      "path": "./assets/kirby/pixel/ninja.gif",
+      "pixelated": true
+    }
+  },
+  "companions": {
+    "waddle_dee": "./assets/kirby/hd/waddle_dee.gif",
+    "waddle_doo": "./assets/kirby/hd/waddle_doo.gif",
+    "meta_knight": "./assets/kirby/hd/meta_knight.gif",
+    "medal": "./assets/kirby/pixel/medal.gif"
+  },
+  "abilities": {
+    "japanese": "./assets/kirby/pixel/ninja.gif",
+    "salad": "./assets/kirby/pixel/parasol.gif",
+    "homecook": "./assets/kirby/pixel/cook.gif",
+    "quick": "./assets/kirby/pixel/jet.gif",
+    "local": "./assets/kirby/pixel/stone.gif"
+  },
+  "gacha_stickers": [
+    {
+      "id": "ok",
+      "name_zh": "OK 卡比",
+      "path": "./assets/kirby/hd/ok.gif",
+      "pixelated": false
+    },
+    {
+      "id": "exact",
+      "name_zh": "完全正確卡比",
+      "path": "./assets/kirby/hd/exact.gif",
+      "pixelated": false
+    },
+    {
+      "id": "hmm",
+      "name_zh": "沉思卡比",
+      "path": "./assets/kirby/hd/hmm.gif",
+      "pixelated": false
+    },
+    {
+      "id": "quick",
+      "name_zh": "閃電拔槍卡比",
+      "path": "./assets/kirby/hd/quick.gif",
+      "pixelated": false
+    },
+    {
+      "id": "question",
+      "name_zh": "問號卡比",
+      "path": "./assets/kirby/hd/question.gif",
+      "pixelated": false
+    },
+    {
+      "id": "cheer",
+      "name_zh": "打氣卡比",
+      "path": "./assets/kirby/hd/cheer.gif",
+      "pixelated": false
+    },
+    {
+      "id": "party",
+      "name_zh": "派對卡比",
+      "path": "./assets/kirby/hd/party.gif",
+      "pixelated": false
+    },
+    {
+      "id": "kirby_cafe_closing",
+      "name_zh": "Kirby Café 晚安動畫",
+      "path": "./assets/kirby/hd/kirby_cafe_closing.gif",
+      "pixelated": false
+    },
+    {
+      "id": "kirby_cafe_intro",
+      "name_zh": "Kirby Café 登場動畫",
+      "path": "./assets/kirby/hd/kirby_cafe_intro.gif",
+      "pixelated": false
+    },
+    {
+      "id": "meta_knight",
+      "name_zh": "魅塔騎士應援",
+      "path": "./assets/kirby/hd/meta_knight.gif",
+      "pixelated": false
+    },
+    {
+      "id": "waddle_doo",
+      "name_zh": "瓦豆魯篤",
+      "path": "./assets/kirby/hd/waddle_doo.gif",
+      "pixelated": false
+    },
+    {
+      "id": "wheel",
+      "name_zh": "車輪卡比（點陣）",
+      "path": "./assets/kirby/pixel/wheel.gif",
+      "pixelated": true
+    },
+    {
+      "id": "pixel_dance",
+      "name_zh": "勝利之舞卡比（點陣）",
+      "path": "./assets/kirby/pixel/dance.gif",
+      "pixelated": true
+    },
+    {
+      "id": "pixel_sleep",
+      "name_zh": "瞌睡卡比（點陣）",
+      "path": "./assets/kirby/pixel/sleep.gif",
+      "pixelated": true
+    },
+    {
+      "id": "uh",
+      "name_zh": "呆萌卡比",
+      "path": "./assets/kirby/hd/uh.gif",
+      "pixelated": false
+    },
+    {
+      "id": "wake_up",
+      "name_zh": "早安起床卡比",
+      "path": "./assets/kirby/hd/wake_up.gif",
+      "pixelated": false
+    },
+    {
+      "id": "lets_do_this",
+      "name_zh": "熱血出發卡比",
+      "path": "./assets/kirby/hd/lets_do_this.gif",
+      "pixelated": false
+    },
+    {
+      "id": "on_my_way",
+      "name_zh": "飛奔趕路卡比",
+      "path": "./assets/kirby/hd/on_my_way.gif",
+      "pixelated": false
+    },
+    {
+      "id": "rolling",
+      "name_zh": "滾滾吃飽卡比",
+      "path": "./assets/kirby/hd/rolling.gif",
+      "pixelated": false
+    },
+    {
+      "id": "headpats",
+      "name_zh": "摸頭撒嬌卡比",
+      "path": "./assets/kirby/hd/headpats.gif",
+      "pixelated": false
+    }
+  ],
+  "files": {
+    "hd/idle.gif": {
+      "path": "./assets/kirby/hd/idle.gif",
+      "category": "hd",
+      "bytes": 200153,
+      "width": 356,
+      "height": 286,
+      "mime": "image/gif",
+      "source_title": "File:NL Sticker Yep Yep.gif",
+      "pixelated": false
+    },
+    "hd/inhale.gif": {
+      "path": "./assets/kirby/hd/inhale.gif",
+      "category": "hd",
+      "bytes": 81495,
+      "width": 370,
+      "height": 292,
+      "mime": "image/gif",
+      "source_title": "File:NL Sticker Inhale.gif",
+      "pixelated": false
+    },
+    "hd/dance.gif": {
+      "path": "./assets/kirby/hd/dance.gif",
+      "category": "hd",
+      "bytes": 85169,
+      "width": 366,
+      "height": 298,
+      "mime": "image/gif",
+      "source_title": "File:NL Sticker Kirby Dance.gif",
+      "pixelated": false
+    },
+    "hd/sleep.gif": {
+      "path": "./assets/kirby/hd/sleep.gif",
+      "category": "hd",
+      "bytes": 222158,
+      "width": 354,
+      "height": 292,
+      "mime": "image/gif",
+      "source_title": "File:NL Sticker Sleep.gif",
+      "pixelated": false
+    },
+    "hd/headpats.gif": {
+      "path": "./assets/kirby/hd/headpats.gif",
+      "category": "hd",
+      "bytes": 92343,
+      "width": 370,
+      "height": 212,
+      "mime": "image/gif",
+      "source_title": "File:NL Sticker Headpats.gif",
+      "pixelated": false
+    },
+    "hd/cheer.gif": {
+      "path": "./assets/kirby/hd/cheer.gif",
+      "category": "hd",
+      "bytes": 189722,
+      "width": 368,
+      "height": 296,
+      "mime": "image/gif",
+      "source_title": "File:NL Sticker Cheer up.gif",
+      "pixelated": false
+    },
+    "hd/ok.gif": {
+      "path": "./assets/kirby/hd/ok.gif",
+      "category": "hd",
+      "bytes": 114035,
+      "width": 320,
+      "height": 298,
+      "mime": "image/gif",
+      "source_title": "File:NL Sticker OK.gif",
+      "pixelated": false
+    },
+    "hd/hmm.gif": {
+      "path": "./assets/kirby/hd/hmm.gif",
+      "category": "hd",
+      "bytes": 172998,
+      "width": 344,
+      "height": 292,
+      "mime": "image/gif",
+      "source_title": "File:NL Sticker Hmm.gif",
+      "pixelated": false
+    },
+    "hd/party.gif": {
+      "path": "./assets/kirby/hd/party.gif",
+      "category": "hd",
+      "bytes": 224510,
+      "width": 370,
+      "height": 300,
+      "mime": "image/gif",
+      "source_title": "File:NL Sticker Party.gif",
+      "pixelated": false
+    },
+    "hd/quick.gif": {
+      "path": "./assets/kirby/hd/quick.gif",
+      "category": "hd",
+      "bytes": 144818,
+      "width": 370,
+      "height": 300,
+      "mime": "image/gif",
+      "source_title": "File:NL Sticker Quick Draw.gif",
+      "pixelated": false
+    },
+    "hd/rolling.gif": {
+      "path": "./assets/kirby/hd/rolling.gif",
+      "category": "hd",
+      "bytes": 119165,
+      "width": 370,
+      "height": 296,
+      "mime": "image/gif",
+      "source_title": "File:NL Sticker Rolling.gif",
+      "pixelated": false
+    },
+    "hd/exact.gif": {
+      "path": "./assets/kirby/hd/exact.gif",
+      "category": "hd",
+      "bytes": 246713,
+      "width": 370,
+      "height": 300,
+      "mime": "image/gif",
+      "source_title": "File:NL Sticker Exactly.gif",
+      "pixelated": false
+    },
+    "hd/waddle_dee.gif": {
+      "path": "./assets/kirby/hd/waddle_dee.gif",
+      "category": "hd",
+      "bytes": 101558,
+      "width": 334,
+      "height": 232,
+      "mime": "image/gif",
+      "source_title": "File:NL Sticker Waddle Dee.gif",
+      "pixelated": false
+    },
+    "hd/waddle_doo.gif": {
+      "path": "./assets/kirby/hd/waddle_doo.gif",
+      "category": "hd",
+      "bytes": 184064,
+      "width": 366,
+      "height": 272,
+      "mime": "image/gif",
+      "source_title": "File:NL Sticker Waddle Doo.gif",
+      "pixelated": false
+    },
+    "hd/meta_knight.gif": {
+      "path": "./assets/kirby/hd/meta_knight.gif",
+      "category": "hd",
+      "bytes": 137336,
+      "width": 368,
+      "height": 298,
+      "mime": "image/gif",
+      "source_title": "File:NL Sticker Meta Knight.gif",
+      "pixelated": false
+    },
+    "hd/splat.gif": {
+      "path": "./assets/kirby/hd/splat.gif",
+      "category": "hd",
+      "bytes": 121947,
+      "width": 352,
+      "height": 296,
+      "mime": "image/gif",
+      "source_title": "File:NL Sticker Splat.gif",
+      "pixelated": false
+    },
+    "hd/uh.gif": {
+      "path": "./assets/kirby/hd/uh.gif",
+      "category": "hd",
+      "bytes": 120709,
+      "width": 370,
+      "height": 300,
+      "mime": "image/gif",
+      "source_title": "File:NL Sticker Uh.gif",
+      "pixelated": false
+    },
+    "hd/question.gif": {
+      "path": "./assets/kirby/hd/question.gif",
+      "category": "hd",
+      "bytes": 74094,
+      "width": 360,
+      "height": 296,
+      "mime": "image/gif",
+      "source_title": "File:NL Sticker Question.gif",
+      "pixelated": false
+    },
+    "hd/wake_up.gif": {
+      "path": "./assets/kirby/hd/wake_up.gif",
+      "category": "hd",
+      "bytes": 158041,
+      "width": 370,
+      "height": 298,
+      "mime": "image/gif",
+      "source_title": "File:NL Sticker Wake up.gif",
+      "pixelated": false
+    },
+    "hd/lets_do_this.gif": {
+      "path": "./assets/kirby/hd/lets_do_this.gif",
+      "category": "hd",
+      "bytes": 212868,
+      "width": 364,
+      "height": 280,
+      "mime": "image/gif",
+      "source_title": "File:NL Sticker Let's do this.gif",
+      "pixelated": false
+    },
+    "hd/on_my_way.gif": {
+      "path": "./assets/kirby/hd/on_my_way.gif",
+      "category": "hd",
+      "bytes": 184688,
+      "width": 356,
+      "height": 300,
+      "mime": "image/gif",
+      "source_title": "File:NL Sticker On my way.gif",
+      "pixelated": false
+    },
+    "hd/kirby_cafe_closing.gif": {
+      "path": "./assets/kirby/hd/kirby_cafe_closing.gif",
+      "category": "hd",
+      "bytes": 1804750,
+      "width": 350,
+      "height": 238,
+      "mime": "image/gif",
+      "source_title": "File:Kirby Cafe closing animation.gif",
+      "pixelated": false
+    },
+    "hd/kirby_cafe_intro.gif": {
+      "path": "./assets/kirby/hd/kirby_cafe_intro.gif",
+      "category": "hd",
+      "bytes": 768763,
+      "width": 320,
+      "height": 219,
+      "mime": "image/gif",
+      "source_title": "File:Kirby Cafe first Twitter post.gif",
+      "pixelated": false
+    },
+    "pixel/idle.gif": {
+      "path": "./assets/kirby/pixel/idle.gif",
+      "category": "pixel",
+      "bytes": 1043,
+      "width": 53,
+      "height": 24,
+      "mime": "image/gif",
+      "source_title": "File:KirbySSU.gif",
+      "pixelated": true
+    },
+    "pixel/dance.gif": {
+      "path": "./assets/kirby/pixel/dance.gif",
+      "category": "pixel",
+      "bytes": 3555553,
+      "width": 212,
+      "height": 93,
+      "mime": "image/gif",
+      "source_title": "File:KSSU Kirby Dance.gif",
+      "pixelated": true
+    },
+    "pixel/cook.gif": {
+      "path": "./assets/kirby/pixel/cook.gif",
+      "category": "pixel",
+      "bytes": 1997,
+      "width": 34,
+      "height": 44,
+      "mime": "image/gif",
+      "source_title": "File:KSSU Cook sprite.gif",
+      "pixelated": true
+    },
+    "pixel/ninja.gif": {
+      "path": "./assets/kirby/pixel/ninja.gif",
+      "category": "pixel",
+      "bytes": 1694,
+      "width": 37,
+      "height": 34,
+      "mime": "image/gif",
+      "source_title": "File:KSSU Ninja Kirby Sprite Animated.gif",
+      "pixelated": true
+    },
+    "pixel/parasol.gif": {
+      "path": "./assets/kirby/pixel/parasol.gif",
+      "category": "pixel",
+      "bytes": 1943,
+      "width": 51,
+      "height": 25,
+      "mime": "image/gif",
+      "source_title": "File:KSSU Parasol Kirby Sprite Animated.gif",
+      "pixelated": true
+    },
+    "pixel/jet.gif": {
+      "path": "./assets/kirby/pixel/jet.gif",
+      "category": "pixel",
+      "bytes": 1004,
+      "width": 54,
+      "height": 27,
+      "mime": "image/gif",
+      "source_title": "File:KSSU Jet Kirby Sprite Animated.gif",
+      "pixelated": true
+    },
+    "pixel/stone.gif": {
+      "path": "./assets/kirby/pixel/stone.gif",
+      "category": "pixel",
+      "bytes": 15785,
+      "width": 25,
+      "height": 32,
+      "mime": "image/gif",
+      "source_title": "File:KSSU Stone Kirby Sprite Animated.gif",
+      "pixelated": true
+    },
+    "pixel/medal.gif": {
+      "path": "./assets/kirby/pixel/medal.gif",
+      "category": "pixel",
+      "bytes": 674,
+      "width": 16,
+      "height": 16,
+      "mime": "image/gif",
+      "source_title": "File:KSSU Cleared Medal Sprite Animated.gif",
+      "pixelated": true
+    },
+    "pixel/sword.gif": {
+      "path": "./assets/kirby/pixel/sword.gif",
+      "category": "pixel",
+      "bytes": 34917,
+      "width": 63,
+      "height": 64,
+      "mime": "image/gif",
+      "source_title": "File:KSSU Sword - Sword Spin.gif",
+      "pixelated": true
+    },
+    "pixel/painter.png": {
+      "path": "./assets/kirby/pixel/painter.png",
+      "category": "pixel",
+      "bytes": 389,
+      "width": 28,
+      "height": 26,
+      "mime": "image/png",
+      "source_title": "File:KSSU Paint Kirby Sprite.png",
+      "pixelated": true
+    },
+    "pixel/sleep.gif": {
+      "path": "./assets/kirby/pixel/sleep.gif",
+      "category": "pixel",
+      "bytes": 1951,
+      "width": 32,
+      "height": 23,
+      "mime": "image/gif",
+      "source_title": "File:KSSU Sleep Kirby Sprite Animated.gif",
+      "pixelated": true
+    },
+    "pixel/wheel.gif": {
+      "path": "./assets/kirby/pixel/wheel.gif",
+      "category": "pixel",
+      "bytes": 3205,
+      "width": 28,
+      "height": 26,
+      "mime": "image/gif",
+      "source_title": "File:KSSU Wheel Kirby Sprite Animated.gif",
+      "pixelated": true
+    }
+  }
+}

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#ff6fa9" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="卡比減脂" />
+  <meta name="description" content="星之卡比減脂助手｜銅鑼灣外食＋WFH快煮＋長按注水＋核心計時＋腰圍追蹤" />
+  <title>星之卡比減脂助手 ⭐</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/icons/apple-touch-icon-180.png" />
+  <link rel="icon" type="image/gif" href="./assets/kirby/hd/idle.gif" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/theme.css" />
+  <link rel="stylesheet" href="./css/components.css" />
+  <link rel="stylesheet" href="./css/animations.css" />
+</head>
+<body>
+  <!-- Night Mode Twinkling Starfield Backdrop -->
+  <div id="night-starfield" class="night-starfield" aria-hidden="true"></div>
+
+  <!-- Particle Feedback Overlay -->
+  <div id="particle-layer" class="particle-layer" aria-hidden="true"></div>
+
+  <!-- Mobile-First App Shell -->
+  <div id="app-shell" class="app-shell">
+    <!-- Sticky Soft-Neon Header -->
+    <header id="app-header" class="app-header glass-card">
+      <div class="header-top-row">
+        <div class="brand-group">
+          <img id="header-kirby-icon" class="header-mini-avatar" src="./assets/kirby/hd/idle.gif" alt="Kirby" />
+          <div class="brand-text">
+            <h1 class="app-title">星之卡比減脂助手</h1>
+            <div class="header-subtitle" id="header-subtitle">1,500–1,650 kcal · 蛋白 95–110g</div>
+          </div>
+        </div>
+        <div class="header-actions">
+          <button id="btn-toggle-night" class="icon-btn tactile-btn" type="button" aria-label="切換日夜模式" title="切換日夜模式">🌙</button>
+          <button id="btn-toggle-mute" class="icon-btn tactile-btn" type="button" aria-label="切換音效" title="切換音效">🔊</button>
+          <button id="btn-open-settings" class="icon-btn tactile-btn" type="button" aria-label="設定" title="設定">⚙️</button>
+        </div>
+      </div>
+
+      <div class="header-stats-row">
+        <div class="stat-pill stat-pill-level" id="pill-level">
+          <span class="pill-dot">✨</span>
+          <span id="header-level-text">Lv.1</span>
+          <span class="exp-mini-bar"><span id="header-exp-fill" class="exp-mini-fill" style="width: 0%"></span></span>
+        </div>
+        <div class="stat-pill stat-pill-coins" id="pill-coins">
+          <span>⭐</span>
+          <span id="header-coins-text">0</span>
+          <span class="pill-unit">幣</span>
+        </div>
+        <div class="stat-pill stat-pill-shield" id="pill-shields">
+          <span>🛡️</span>
+          <span id="header-shields-text">1</span>
+        </div>
+        <div class="stat-pill stat-pill-sync" id="pill-sync-status" title="同步狀態">
+          <span id="header-sync-dot" class="sync-dot offline"></span>
+          <span id="header-sync-text">本機</span>
+        </div>
+      </div>
+
+      <div id="env-test-banner" class="env-test-banner is-hidden" role="status">
+        <span class="env-test-copy">🧪 測試沙盒模式 (test) — 安全測試唔影響正式區</span>
+        <button id="btn-exit-test-env" class="env-exit-btn tactile-btn" type="button">切返正式區</button>
+      </div>
+    </header>
+
+    <!-- Main View Router Container -->
+    <main id="main-view" class="main-view" role="main">
+      <div class="loading-shell glass-card">
+        <img src="./assets/kirby/hd/wake_up.gif" alt="Kirby 醒緊" class="loading-kirby" />
+        <p class="loading-text">卡比準備緊小屋同銅鑼灣美食清單…</p>
+      </div>
+    </main>
+  </div>
+
+  <!-- Fixed Bottom 4-Tab Thumb-Zone Navigation -->
+  <nav id="bottom-nav" class="bottom-nav" aria-label="主導覽列">
+    <button id="nav-tab-room" class="nav-tab tactile-btn is-active" data-tab="room" type="button">
+      <span class="nav-icon">⭐</span>
+      <span class="nav-label">卡比小屋</span>
+      <span id="nav-badge-room" class="nav-badge is-hidden">!</span>
+    </button>
+    <button id="nav-tab-meals" class="nav-tab tactile-btn" data-tab="meals" type="button">
+      <span class="nav-icon">🍽️</span>
+      <span class="nav-label">食咩好</span>
+    </button>
+    <button id="nav-tab-tracker" class="nav-tab tactile-btn" data-tab="tracker" type="button">
+      <span class="nav-icon">💧</span>
+      <span class="nav-label">打卡＆核心</span>
+    </button>
+    <button id="nav-tab-progress" class="nav-tab tactile-btn" data-tab="progress" type="button">
+      <span class="nav-icon">📊</span>
+      <span class="nav-label">進度＆AI</span>
+      <span id="nav-badge-progress" class="nav-badge is-hidden"></span>
+    </button>
+  </nav>
+
+  <!-- Global Modal Backdrop -->
+  <div id="modal-root" class="modal-root is-hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title-heading">
+    <div id="modal-backdrop" class="modal-backdrop"></div>
+    <div id="modal-card" class="modal-card glass-card">
+      <div class="modal-header">
+        <h2 id="modal-title-heading" class="modal-title"></h2>
+        <button id="btn-modal-close" class="icon-btn tactile-btn" type="button" aria-label="關閉視窗">✕</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Ordering Flashcard Full-Screen Overlay -->
+  <div id="flashcard-overlay" class="flashcard-overlay is-hidden" role="dialog" aria-modal="true">
+    <div id="flashcard-content" class="flashcard-content"></div>
+  </div>
+
+  <!-- Toast Stack -->
+  <div id="toast-stack" class="toast-stack" aria-live="polite"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

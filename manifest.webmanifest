@@ -1,0 +1,26 @@
+{
+  "name": "星之卡比減脂助手",
+  "short_name": "卡比減脂",
+  "description": "3–6 個月可持續減脂決策助手｜銅鑼灣外食＋WFH 快煮＋卡比小屋養成",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#ff6fa9",
+  "background_color": "#fff4f8",
+  "lang": "zh-HK",
+  "icons": [
+    {
+      "src": "./assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

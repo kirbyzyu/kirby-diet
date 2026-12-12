@@ -1,0 +1,207 @@
+/* =========================================================
+   Kirby Soft-Neon Theme & Design Tokens
+   ========================================================= */
+
+:root {
+  --bg-canvas: #FFF4F8;
+  --bg-gradient: radial-gradient(circle at 12% 8%, rgba(255, 182, 217, 0.42) 0%, transparent 45%),
+                 radial-gradient(circle at 88% 18%, rgba(124, 240, 255, 0.25) 0%, transparent 42%),
+                 linear-gradient(180deg, #FFF4F8 0%, #FFEAF2 55%, #FFF7FA 100%);
+  --glass-bg: rgba(255, 255, 255, 0.80);
+  --glass-bg-strong: rgba(255, 255, 255, 0.92);
+  --glass-border: rgba(255, 126, 179, 0.34);
+  --glass-border-strong: rgba(255, 92, 161, 0.56);
+
+  --text-main: #4A2538;
+  --text-sub: #7D4A63;
+  --text-muted: #A37289;
+
+  --pink-primary: #FF5CA1;
+  --pink-deep: #D9387C;
+  --pink-soft: #FFE1EE;
+  --cyan-neon: #26D7E8;
+  --cyan-soft: #E0FCFF;
+  --gold-neon: #FFB82E;
+  --gold-soft: #FFF5D6;
+  --mint-neon: #28C98D;
+  --mint-soft: #E3FAF1;
+  --violet-neon: #9E6BFF;
+
+  --neon-glow-pink: 0 8px 26px rgba(255, 92, 161, 0.18), 0 0 0 1px rgba(255, 140, 190, 0.35);
+  --neon-glow-cyan: 0 8px 24px rgba(38, 215, 232, 0.20), 0 0 0 1px rgba(38, 215, 232, 0.35);
+  --neon-glow-gold: 0 8px 24px rgba(255, 184, 46, 0.22), 0 0 0 1px rgba(255, 184, 46, 0.38);
+
+  --nav-bg: rgba(255, 250, 253, 0.90);
+  --input-bg: rgba(255, 255, 255, 0.92);
+  --chip-bg: rgba(255, 240, 246, 0.9);
+  --modal-backdrop: rgba(45, 18, 38, 0.52);
+
+  --radius-xl: 24px;
+  --radius-lg: 18px;
+  --radius-md: 14px;
+  --radius-pill: 999px;
+
+  --font-main: 'Nunito', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, 'PingFang HK', 'Microsoft JhengHei', sans-serif;
+}
+
+/* Auto / Manual Night Mode (23:00–05:59 or manual toggle) */
+body.night-mode {
+  --bg-canvas: #140E29;
+  --bg-gradient: radial-gradient(circle at 20% 10%, rgba(169, 92, 255, 0.28) 0%, transparent 45%),
+                 radial-gradient(circle at 85% 25%, rgba(255, 92, 178, 0.20) 0%, transparent 45%),
+                 linear-gradient(180deg, #140E29 0%, #1C1139 50%, #241447 100%);
+  --glass-bg: rgba(33, 21, 66, 0.80);
+  --glass-bg-strong: rgba(42, 27, 82, 0.94);
+  --glass-border: rgba(206, 138, 255, 0.36);
+  --glass-border-strong: rgba(255, 122, 198, 0.62);
+
+  --text-main: #FAF0FF;
+  --text-sub: #D8C2EF;
+  --text-muted: #A98FD1;
+
+  --pink-primary: #FF75B5;
+  --pink-deep: #FFA0CE;
+  --pink-soft: rgba(255, 117, 181, 0.18);
+  --cyan-neon: #4CEBFF;
+  --cyan-soft: rgba(76, 235, 255, 0.16);
+  --gold-neon: #FFD05B;
+  --gold-soft: rgba(255, 208, 91, 0.16);
+  --mint-neon: #4AE7AC;
+  --mint-soft: rgba(74, 231, 172, 0.16);
+
+  --neon-glow-pink: 0 8px 28px rgba(255, 110, 185, 0.24), 0 0 14px rgba(176, 102, 255, 0.18);
+  --neon-glow-cyan: 0 8px 26px rgba(76, 235, 255, 0.22);
+  --neon-glow-gold: 0 8px 26px rgba(255, 208, 91, 0.22);
+
+  --nav-bg: rgba(24, 15, 50, 0.92);
+  --input-bg: rgba(48, 32, 92, 0.9);
+  --chip-bg: rgba(58, 38, 107, 0.78);
+  --modal-backdrop: rgba(8, 4, 20, 0.74);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  font-family: var(--font-main);
+  color: var(--text-main);
+  background-color: var(--bg-canvas);
+  background-image: var(--bg-gradient);
+  background-attachment: fixed;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  min-height: 100dvh;
+  transition: background-color 0.35s ease, color 0.3s ease;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.is-hidden {
+  display: none !important;
+}
+
+/* Pixel-Art Crisp Rendering for NDS Kirby Sprites */
+.pixel-sprite {
+  image-rendering: -moz-crisp-edges;
+  image-rendering: -webkit-crisp-edges;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* Mobile-First Centered Shell (<= 440px) */
+.app-shell {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 440px;
+  margin: 0 auto;
+  padding: calc(10px + env(safe-area-inset-top, 0px))
+           calc(12px + env(safe-area-inset-right, 0px))
+           calc(92px + env(safe-area-inset-bottom, 0px))
+           calc(12px + env(safe-area-inset-left, 0px));
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Translucent Frosted Glass Card */
+.glass-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1.5px solid var(--glass-border);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--neon-glow-pink);
+}
+
+/* Night Starfield Layer */
+.night-starfield {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0;
+  transition: opacity 0.45s ease;
+  overflow: hidden;
+}
+
+body.night-mode .night-starfield {
+  opacity: 1;
+}
+
+.night-star {
+  position: absolute;
+  border-radius: 50%;
+  background: #FFF6C7;
+  box-shadow: 0 0 8px rgba(255, 240, 175, 0.9);
+  animation: twinkleStar var(--dur, 3s) ease-in-out infinite;
+  animation-delay: var(--delay, 0s);
+}
+
+/* Particle Layer */
+.particle-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 120;
+  overflow: hidden;
+}
